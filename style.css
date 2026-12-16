@@ -1,13 +1,18 @@
+:root {
+    --dark-gray-blue: hsl(217, 19%, 35%);
+    --gray-blue: hsl(214, 17%, 51%);
+    --grayish-blur: hsl(212, 23%, 69%);
+    --light-grayish-blue: hsl(210, 46%, 95%);
+}
+
 .attribution {
     font-size: 0.6875rem;
     text-align: center;
 }
 
 .attribution a {
-    color: hsl(228, 45%, 44%);
+    color: var(--dark-gray-blue);
 }
-
-:root {}
 
 body {
     font-family: 'Manrope', sans-serif;
