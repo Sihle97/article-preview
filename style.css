@@ -39,6 +39,7 @@ section {
     display: flex;
     align-items: center;
     margin-top: 1rem;
+    margin-bottom: 1rem;
 }
 
 .author-info {
@@ -62,6 +63,8 @@ h2 {
 
 .share-button {
     margin-left: auto;
+    border-radius: 50%;
+    border-color: transparent;
 }
 
 @media (min-width: 420px) {}
