@@ -72,6 +72,12 @@ h2 {
     color: var(--grayish-blue);
 }
 
+.share-button:hover {
+    background-color: var(--light-grayish-blue);
+    transition: background-color 0.3s ease-in-out;
+    transform: translate(2px, 2px);
+}
+
 .page-links {
     display: none;
     align-items: center;
