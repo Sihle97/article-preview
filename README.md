@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub](https://your-solution-url.com)
-- Live Site URL: [Live Site](https://your-live-site-url.com)
+- Solution URL: [GitHub](https://github.com/Sihle97/article-preview)
+- Live Site URL: [Live Site](https://Sihle97.github.io/article-preview/)
 
 ## My process
 
