@@ -1,16 +1,7 @@
-var authorButton = document.querySelector(".author-button");
-var linkButton = document.querySelector(".link-button");
+const article = document.querySelector("article");
 
-var authorSection = document.querySelector(".author");
-var socialIcons = document.querySelector(".page-links");
-
-authorButton.addEventListener("click", () => {
-    authorSection.classList.toggle("hidden");
-    socialIcons.classList.toggle("hidden");
+document.querySelectorAll(".share-button").forEach(button => {
+    button.addEventListener("click", () => {
+        article.classList.toggle("share-open");
+    });
 });
-
-linkButton.addEventListener("click", () => {
-    authorSection.classList.toggle("hidden");
-    socialIcons.classList.toggle("hidden");
-});
-
