@@ -53,6 +53,10 @@ article {
     margin-top: 1rem;
 }
 
+h1 {
+    font-size: 2rem;
+}
+
 h2 {
     height: auto;
     margin: 0;
