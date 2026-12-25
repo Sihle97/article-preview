@@ -147,8 +147,8 @@ span {
 
     .share-open .page-links {
         position: absolute;
-        top: 66%;
-        right: 2%;
+        top: 15.5rem;
+        right: 0.5rem;
         width: auto;
         border-radius: 10px;
     }
@@ -169,8 +169,8 @@ span {
     .share-open .triangle {
         display: block;
         position: absolute;
-        top: 78%;
-        right: 20%;
+        top: 18.5rem;
+        right: 6rem;
         width: 0;
         height: 0;
         border-left: 10px solid transparent;
