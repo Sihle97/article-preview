@@ -14,8 +14,14 @@ function switchAria(ariaExpanded) {
 }
 
 authorButton.addEventListener("click", () => {
-    authorButton.setAttribute("aria-expanded", String(ariaExpanded));
     switchAria(ariaExpanded);
+    authorButton.setAttribute("aria-expanded", String(ariaExpanded));
+    article.toggle("share-open")
+});
+
+linkButton.addEventListener("click", () => {
+    switchAria(ariaExpanded);
+    authorButton.setAttribute("aria-expanded", String(ariaExpanded));
     article.toggle("share-open")
 
     if (ariaExpanded) {
@@ -23,13 +29,6 @@ authorButton.addEventListener("click", () => {
     } else {
         authorButton.focus();
     }
-});
-
-linkButton.addEventListener("click", () => {
-    set aria expanded to false
-    toggle share - open in aricle
-
-    focus on
 });
 
 
