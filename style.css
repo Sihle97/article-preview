@@ -103,6 +103,13 @@ h2 {
 .social-icon {
     margin-left: 1rem;
     margin-right: 1rem;
+
+    transition: transform 0.3s ease-in-out;
+}
+
+.social-icon:hover,
+.social-icon:focus-visible {
+    transform: scale(1.2);
 }
 
 .article-content {
