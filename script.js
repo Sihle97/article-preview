@@ -1,6 +1,5 @@
 const article = document.querySelector("article");
 const authorButton = document.querySelector(".author-button");
-const linkButton = document.querySelector(".link-button")
 const firstLink = document.querySelector("a");
 let ariaExpanded = false;
 
