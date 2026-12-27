@@ -25,4 +25,4 @@ document.querySelectorAll(".share-button").forEach(button => {
             authorButton.focus();
         }
     })
-});
+}); 
