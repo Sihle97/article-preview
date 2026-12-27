@@ -7,10 +7,8 @@ let ariaExpanded = false;
 function switchAria(ariaFlag) {
 
     if (ariaFlag) {
-        console.log("Setting to false");
         ariaExpanded = false;
     } else {
-        console.log("Setting to true");
         ariaExpanded = true;
     }
 }
