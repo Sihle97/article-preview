@@ -146,14 +146,28 @@ span {
         max-width: 700px;
     }
 
+    article {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .author {
+        margin-top: auto;
+    }
+
+    .page-links {
+        margin: auto;
+    }
+
     .share-open .author {
         display: flex;
     }
 
     .share-open .page-links {
         position: absolute;
-        top: 15.5rem;
-        right: 0.5rem;
+        bottom: 5rem;
+        right: 0;
         width: auto;
         border-radius: 10px;
     }
@@ -171,11 +185,11 @@ span {
         min-width: 35%;
     }
 
-    .share-open .triangle {
-        display: block;
+    .share-open .page-links::after {
+        content: "";
         position: absolute;
-        top: 18.5rem;
-        right: 6rem;
+        bottom: -1.25rem;
+        right: 5.5rem;
         width: 0;
         height: 0;
         border-left: 10px solid transparent;
