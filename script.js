@@ -7,8 +7,10 @@ let ariaExpanded = false;
 function switchAria(ariaFlag) {
 
     if (ariaFlag) {
+        console.log("Setting to false");
         ariaExpanded = false;
     } else {
+        console.log("Setting to true");
         ariaExpanded = true;
     }
 }
@@ -18,5 +20,11 @@ document.querySelectorAll(".share-button").forEach(button => {
         switchAria(ariaExpanded);
         authorButton.setAttribute("aria-expanded", String(ariaExpanded));
         article.classList.toggle("share-open")
+
+        if (ariaExpanded) {
+            firstLink.focus();
+        } else {
+            authorButton.focus();
+        }
     })
 });
